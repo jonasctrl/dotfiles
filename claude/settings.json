@@ -7,11 +7,17 @@
     "ask": [
       "Bash(git push *)",
       "Bash(gh pr create *)",
+      "Bash(gh stack sync *)",
+      "Bash(gh stack push *)",
+      "Bash(gh stack submit *)",
+      "Bash(gh stack merge *)",
+      "Bash(gh stack link *)",
+      "Bash(gh stack unstack *)",
       "Workflow"
     ],
     "defaultMode": "auto"
   },
-  "model": "opus[1m]",
+  "model": "opus",
   "hooks": {
     "PostToolUse": [
       {
@@ -32,7 +38,16 @@
   },
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true,
-    "context7@claude-plugins-official": true
+    "context7@claude-plugins-official": true,
+    "db@advbet": true
+  },
+  "extraKnownMarketplaces": {
+    "advbet": {
+      "source": {
+        "source": "github",
+        "repo": "advbet/skills"
+      }
+    }
   },
   "outputStyle": "Concise",
   "effortLevel": "xhigh",
