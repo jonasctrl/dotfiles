@@ -1,5 +1,6 @@
 alias reload="exec zsh"
 alias v='nvim'
+alias c='claude'
 alias ls='ls --color=auto'
 alias ll='ls -lah --color=auto'
 alias grep='grep --color=auto'
