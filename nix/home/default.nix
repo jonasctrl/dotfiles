@@ -51,7 +51,7 @@
     settings.pull.rebase = false;
     settings.push.autoSetupRemote = true;
     # settings.fetch.prune = true;
-    settings.merge.conflictStyle = "zdiff3";
+    # settings.merge.conflictStyle = "zdiff3";
     settings.rerere.enabled = true;
     settings.help.autocorrect = "prompt";
     ignores = [

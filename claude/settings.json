@@ -7,6 +7,21 @@
     "ask": [
       "Bash(git push *)",
       "Bash(gh pr create *)",
+      "Bash(gh pr comment *)",
+      "Bash(gh pr review *)",
+      "Bash(gh pr edit *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh pr close *)",
+      "Bash(gh issue create *)",
+      "Bash(gh issue comment *)",
+      "Bash(gh issue edit *)",
+      "Bash(gh api *-f *)",
+      "Bash(gh api *-F *)",
+      "Bash(gh api *--field *)",
+      "Bash(gh api *--raw-field *)",
+      "Bash(gh api *-X *)",
+      "Bash(gh api *--method *)",
+      "Bash(gh api *--input *)",
       "Bash(gh stack sync *)",
       "Bash(gh stack push *)",
       "Bash(gh stack submit *)",
@@ -53,7 +68,7 @@
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "high"
+      "effortLevel": "medium"
     }
   },
   "tui": "default",
@@ -61,5 +76,6 @@
     "enabled": true,
     "mode": "hold"
   },
-  "theme": "dark-ansi"
+  "theme": "dark-ansi",
+  "switchModelsOnFlag": true
 }
