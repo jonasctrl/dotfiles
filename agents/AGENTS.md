@@ -3,6 +3,11 @@
 - Never use the em dash "—" in anything you write: chat, code, comments, docs,
   commit messages. Use a plain dash "-" instead. Do not rewrite em dashes in
   existing files unless asked to.
+- Write plain full sentences with a subject and a verb in chat, comments,
+  docs and commit messages. Avoid telegraphic note style that strings
+  fragments together with colons, arrows, slashes or semicolons. Write "The
+  cache is stale because the key changed" instead of "Cause: stale cache, key
+  changed". Keep a colon only where syntax needs it, like YAML or `TODO:`.
 - When writing commit messages, NEVER auto-add your agent name as co-author.
 - Never manually modify any files that are marked as auto-generated.
 - Optimize for the code's lifetime: build for what exists now, not for

@@ -50,6 +50,7 @@
       "bruno"
       "copilot-cli"
       "dbeaver-community"
+      "excalidrawz"
       "font-meslo-lg-nerd-font"
       "ghostty"
       "keymapp"
