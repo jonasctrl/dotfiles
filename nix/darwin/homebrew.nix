@@ -46,6 +46,7 @@
     casks = [
       "nikitabobko/tap/aerospace"
       "android-studio"
+      "anki"
       "bitwarden"
       "bruno"
       "copilot-cli"
