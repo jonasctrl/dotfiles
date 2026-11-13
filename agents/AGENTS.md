@@ -25,3 +25,6 @@
   cause. If renaming things would make the comment redundant, delete it.
 - Name things the way the surrounding code already does, with the same
   vocabulary, abbreviation style and casing.
+- Pass `model: "sonnet"` when delegating searches, lookups or mechanical
+  edits to a general-purpose subagent. Keep the session model for reviews,
+  design and debugging.

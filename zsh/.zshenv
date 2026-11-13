@@ -8,6 +8,10 @@ path=("$HOME/.local/share/mise/shims" $path)
 export XDG_CONFIG_HOME="$HOME/.config"
 export EDITOR="nvim"
 export GOPATH="$HOME/go"
+
+# Colima's socket for tools like dockertest.
+export DOCKER_HOST="unix://$HOME/.config/colima/default/docker.sock"
+
 path=("$HOME/go/bin" $path)
 path=("$HOME/.local/bin" $path)
 path+=("/Applications/Visual Studio Code.app/Contents/Resources/app/bin")

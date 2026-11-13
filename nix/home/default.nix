@@ -65,6 +65,7 @@
       ".direnv/"
       ".claude"
       ".codegraph"
+      ".scratch"
     ];
   };
 

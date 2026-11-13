@@ -28,7 +28,8 @@
       "Bash(gh stack merge *)",
       "Bash(gh stack link *)",
       "Bash(gh stack unstack *)",
-      "Workflow"
+      "Workflow",
+      "Skill(tdd)"
     ],
     "defaultMode": "auto"
   },
@@ -68,7 +69,10 @@
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "xhigh"
     }
   },
   "tui": "default",
