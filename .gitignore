@@ -29,6 +29,7 @@ nix/local.nix
 !zsa/**/*
 !zsh/**/*
 zsh/.zshenv_private
+zsa/*.bin
 
 !**/*.sh
 .DS_Store
