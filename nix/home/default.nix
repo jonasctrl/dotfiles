@@ -35,7 +35,6 @@
     poetry
     pnpm
     nh
-    yazi
     zsh-autosuggestions
     zsh-fzf-tab
   ];
