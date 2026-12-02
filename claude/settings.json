@@ -19,8 +19,8 @@
       "Bash(gh api *-F *)",
       "Bash(gh api *--field *)",
       "Bash(gh api *--raw-field *)",
-      "Bash(gh api *-X *)",
-      "Bash(gh api *--method *)",
+      "Bash(gh api *-X*)",
+      "Bash(gh api *--method*)",
       "Bash(gh api *--input *)",
       "Bash(gh stack sync *)",
       "Bash(gh stack push *)",
@@ -29,20 +29,19 @@
       "Bash(gh stack link *)",
       "Bash(gh stack unstack *)",
       "Workflow",
-      "Skill(tdd)"
+      "Skill(engineering:tdd)"
     ],
     "defaultMode": "auto"
   },
   "model": "opus",
   "hooks": {
-    "PostToolUse": [
+    "Stop": [
       {
-        "matcher": "Write|Edit",
         "hooks": [
           {
             "type": "command",
-            "command": "jq -r '.tool_input.file_path // .tool_response.filePath // empty' | { read -r f; case \"$f\" in *.go) if command -v goimports >/dev/null; then goimports -w \"$f\"; else gofmt -w \"$f\"; fi; if command -v golangci-lint >/dev/null; then golangci-lint fmt \"$f\"; fi;; esac; } 2>&1 || true",
-            "timeout": 10
+            "command": "top=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0; cd \"$top\" || exit 0; f=$({ git diff --name-only --diff-filter=AM HEAD -- '*.go'; git ls-files --others --exclude-standard -- '*.go'; } 2>/dev/null); [ -n \"$f\" ] || exit 0; echo \"$f\" | xargs goimports -w; echo \"$f\" | xargs golangci-lint fmt; true",
+            "timeout": 30
           }
         ]
       }
@@ -66,7 +65,6 @@
     }
   },
   "outputStyle": "Concise",
-  "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "xhigh"
