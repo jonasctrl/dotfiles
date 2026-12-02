@@ -1,9 +1,11 @@
 alias reload="exec zsh"
 alias v='nvim'
-alias c='claude'
 alias ls='ls --color=auto'
 alias ll='ls -lah --color=auto'
 alias grep='grep --color=auto'
 alias glog='git log --pretty=format:"%h - %an, %ar : %s" --abbrev-commit'
 alias gco='git checkout'
 alias gf='git fetch origin'
+
+# NOTE: A session ID in the command line lets tmux-resurrect resume this exact conversation.
+c() { if (( $# )); then claude "$@"; else claude --session-id "$(uuidgen | tr '[:upper:]' '[:lower:]')"; fi }
