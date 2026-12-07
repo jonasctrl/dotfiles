@@ -55,6 +55,7 @@
       "font-meslo-lg-nerd-font"
       "ghostty"
       "keymapp"
+      "nordlayer"
       "obs"
       "obsidian"
       "raycast"
