@@ -66,6 +66,8 @@
     ];
   };
 
+  home.file.".hushlogin".text = "";
+
   home.file.".claude/settings.json".source =
     config.lib.file.mkOutOfStoreSymlink "${config.xdg.configHome}/claude/settings.json";
 

@@ -59,6 +59,7 @@
       "obsidian"
       "raycast"
       "rectangle"
+      "rex-app"
       "the-unarchiver"
       "visual-studio-code"
       "zen"

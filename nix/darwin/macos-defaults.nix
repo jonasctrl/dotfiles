@@ -44,6 +44,19 @@
         # Shortcut for max window: cmd+opt+return
         maximize = { keyCode = 36; modifierFlags = 1572864; };
       };
+
+      # The theme is rex/themes/Ayu, imported once with client.theme.import,
+      # because Rex selects an imported theme by an ID it generates.
+      "com.superlogical.rex" = {
+        "Workspace.terminalFontName" = "MesloLGS Nerd Font Mono";
+        "Workspace.terminalFontPointSize" = 14.0;
+        "Workspace.terminalAllowsLigatures" = false;
+        # 0 turns cursor blinking off.
+        "Workspace.terminalCursorBlinkIntervalMilliseconds" = 0;
+        # Unfocused panes draw at full opacity instead of dimming.
+        "Workspace.inactivePaneContentOpacity" = 1.0;
+        "Workspace.inactivePaneSurfaceOpacity" = 1.0;
+      };
     };
   };
 }
