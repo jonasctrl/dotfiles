@@ -22,6 +22,7 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("vim-options")
+require("rex-session")
 
 require("lazy").setup({
     spec = {
