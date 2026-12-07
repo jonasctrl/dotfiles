@@ -65,7 +65,8 @@
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true,
     "context7@claude-plugins-official": true,
-    "db@advbet": true
+    "db@advbet": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "advbet": {
@@ -89,7 +90,7 @@
     "enabled": true,
     "mode": "hold"
   },
-  "skipWorkflowUsageWarning": true,
+  "skipWorkflowUsageWarning": false,
   "theme": "dark-ansi",
   "switchModelsOnFlag": true
 }
