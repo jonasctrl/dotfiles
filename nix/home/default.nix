@@ -28,6 +28,7 @@
     semgrep
     jq
     sd
+    findutils
     parallel
     tmux
     mise
