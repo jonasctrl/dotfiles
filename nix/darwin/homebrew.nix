@@ -41,6 +41,7 @@
       "nats-io/nats-tools/nats"
       "redis"
       "datawire/blackbird/telepresence"
+      "xcodegen"
     ];
 
     casks = [
