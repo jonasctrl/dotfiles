@@ -50,6 +50,7 @@
       "anki"
       "bitwarden"
       "bruno"
+      "claude"
       "copilot-cli"
       "dbeaver-community"
       "excalidrawz"
