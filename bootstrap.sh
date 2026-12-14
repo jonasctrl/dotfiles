@@ -21,13 +21,13 @@ for f in bashrc zprofile zshrc nix/nix.conf; do
 done
 
 if [ ! -f "$HOME/.config/nix/local.nix" ]; then
-    printf '{\n  user = "%s";\n  gitName = "";\n  gitEmail = "";\n}\n' "$(whoami)" >"$HOME/.config/nix/local.nix"
-    echo "Created nix/local.nix from whoami; fill in gitName/gitEmail and re-run."
+    printf '{\n  user = "%s";\n  gitName = "";\n  gitEmail = "";\n  gitSigningKey = "";\n}\n' "$(whoami)" >"$HOME/.config/nix/local.nix"
+    echo "Created nix/local.nix from whoami; fill in gitName/gitEmail/gitSigningKey and re-run."
     exit 1
 fi
 
 if grep -q '= ""' "$HOME/.config/nix/local.nix"; then
-    echo "nix/local.nix has empty fields; fill in gitName/gitEmail and re-run."
+    echo "nix/local.nix has empty fields; fill in gitName/gitEmail/gitSigningKey and re-run."
     exit 1
 fi
 

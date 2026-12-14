@@ -2,4 +2,5 @@
   user = "macos-username";
   gitName = "Your Name";
   gitEmail = "you@example.com";
+  gitSigningKey = "/Users/macos-username/.ssh/id_ed25519.pub";
 }
