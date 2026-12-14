@@ -21,9 +21,19 @@ automatically-unhide-macos-hidden-apps = true
 # App IDs are used to match applications.
 # osascript -e 'id of app "DBeaver"'
 #
-# Float-by-default model: the first rule floats every new window, then
-# per-app rules below override with 'layout tiling' for apps we want
-# managed.
+# Float-by-default model: the catch-all rule floats every new window, then
+# per-app rules below it override with 'layout tiling' for apps we want
+# managed. Apps matched above the catch-all never reach it, so AeroSpace's
+# own heuristic decides. It tiles their main windows and floats dialogs and
+# popups such as Zen picture-in-picture and Slack huddle controls.
+
+[[on-window-detected]]
+if.app-id = 'app.zen-browser.zen'
+run = ['move-node-to-workspace 7']
+
+[[on-window-detected]]
+if.app-id = 'com.tinyspeck.slackmacgap'
+run = ['move-node-to-workspace 1']
 
 [[on-window-detected]]
 check-further-callbacks = true
@@ -36,10 +46,6 @@ run = ['layout tiling', 'move-node-to-workspace 3']
 [[on-window-detected]]
 if.app-id = 'com.mitchellh.ghostty'
 run = ['layout tiling']
-
-[[on-window-detected]]
-if.app-id = 'com.tinyspeck.slackmacgap'
-run = ['move-node-to-workspace 1']
 
 [[on-window-detected]]
 if.app-id = 'com.apple.mail'
