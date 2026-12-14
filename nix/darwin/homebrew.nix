@@ -65,6 +65,7 @@
       "rectangle"
       "rex-app"
       "slack"
+      "spotify"
       "the-unarchiver"
       "visual-studio-code"
       "zen"
