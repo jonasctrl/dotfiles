@@ -17,6 +17,10 @@
       expose-group-apps = true;
     };
 
+    # Turns off "Displays have separate Spaces". AeroSpace recommends one
+    # Space across all monitors because separate Spaces cause focus bugs.
+    spaces.spans-displays = true;
+
     finder.FXPreferredViewStyle = "Nlsv";
 
     controlcenter.BatteryShowPercentage = true;
