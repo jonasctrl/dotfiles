@@ -16,3 +16,6 @@ jobs:
       - uses: actions/checkout@v6
       - uses: DeterminateSystems/determinate-nix-action@v3
       - uses: DeterminateSystems/update-flake-lock@v29
+        with:
+          commit-msg: "flake.lock: update"
+          pr-title: "flake.lock: update"
