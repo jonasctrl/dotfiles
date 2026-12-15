@@ -48,7 +48,8 @@
     enable = true;
     settings.user.name = local.gitName;
     settings.user.email = local.gitEmail;
-    settings.pull.rebase = false;
+    settings.pull.rebase = true;
+    settings.rebase.autoStash = true;
     settings.push.autoSetupRemote = true;
     # Signing lets GitHub mark my commits Verified, so nobody can pass off commits as mine.
     settings.gpg.format = "ssh";
