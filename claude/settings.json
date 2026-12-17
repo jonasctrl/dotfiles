@@ -4,7 +4,18 @@
     "pr": ""
   },
   "permissions": {
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.kube/config)",
+      "Read(~/.npmrc)",
+      "Read(~/.docker/config.json)"
+    ],
     "ask": [
+      "Bash(git * --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git restore *)",
+      "Bash(git clean *)",
+      "Bash(git stash drop *)",
       "Bash(git push *)",
       "Bash(gh pr create *)",
       "Bash(gh pr comment *)",
