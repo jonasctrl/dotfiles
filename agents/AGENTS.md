@@ -11,7 +11,8 @@
   into two sentences instead. Keep a colon only where syntax needs it, like
   YAML or `TODO:`.
 - When writing commit messages, NEVER auto-add your agent name as co-author.
-- Never manually modify any files that are marked as auto-generated.
+- Never manually modify any files that are marked as auto-generated, because
+  the next run overwrites the edit. Change the source and regenerate instead.
 - Optimize for the code's lifetime. Build for what exists now, not for
   hypothetical future needs, and never pick a worse design because it is
   faster to write. When options differ, state the trade-off in one line and
