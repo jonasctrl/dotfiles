@@ -76,8 +76,10 @@
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true,
     "context7@claude-plugins-official": true,
+    "swift-lsp@claude-plugins-official": true,
     "db@advbet": true,
-    "swift-lsp@claude-plugins-official": true
+    "incident@advbet": true,
+    "payments@advbet": true
   },
   "extraKnownMarketplaces": {
     "advbet": {
