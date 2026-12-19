@@ -79,7 +79,8 @@
     "swift-lsp@claude-plugins-official": true,
     "db@advbet": true,
     "incident@advbet": true,
-    "payments@advbet": true
+    "payments@advbet": true,
+    "clangd-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "advbet": {
